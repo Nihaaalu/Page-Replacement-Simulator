@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Efficient Page Replacement Algorithm Simulator - Visualize FIFO, LRU, and Optimal algorithms.">
+    <title>Page Replacement Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body style="background-color: #0b0b0b;">
+   
+    <div class="app-container">
+        <header class="main-header">
+            <h1>Page Replacement <span class="highlight">Simulator</span></h1>
+            <p>Visualize and Compare Efficient OS Algorithms</p>
+        </header>
+
+        <main>
+            <section class="controls-panel glass-panel">
+                <div class="input-group">
+                    <label for="referenceString">Reference String</label>
+                    <input type="text" id="referenceString" placeholder="e.g., 7 0 1 2 0 3 0 4 2 3" value="7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1">
+                    <small>Space separated integers</small>
+                </div>
+                
+                <div class="input-group">
+                    <label for="frameCount">Frames</label>
+                    <div class="counter-input">
+                        <button id="decFrame" class="btn-icon">-</button>
+                        <input type="number" id="frameCount" value="3" min="1" max="10" readonly>
+                        <button id="incFrame" class="btn-icon">+</button>
+                    </div>
+                </div>
+
+                <div class="algorithm-select">
+                    <label>Algorithm</label>
+                    <div class="radio-group">
+                        <label class="radio-card active">
+                            <input type="radio" name="algo" value="FIFO" checked>
+                            <span>FIFO</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="algo" value="LRU">
+                            <span>LRU</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="algo" value="OPTIMAL">
+                            <span>Optimal</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button id="simulateBtn" class="btn-primary">Simulate</button>
+                    <button id="randomBtn" class="btn-secondary">Random Data</button>
+                </div>
+            </section>
+
+            <section class="results-section">
+                <div class="stats-bar glass-panel" id="statsBar" style="display: none;">
+                    <div class="stat-item">
+                        <span class="stat-label">Total Pages</span>
+                        <span class="stat-value" id="totalPages">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Page Faults</span>
+                        <span class="stat-value fail-color" id="totalFaults">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Page Hits</span>
+                        <span class="stat-value success-color" id="totalHits">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Hit Ratio</span>
+                        <span class="stat-value" id="hitRatio">0%</span>
+                    </div>
+                </div>
+
+                <div id="visualizer" class="visualizer-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
