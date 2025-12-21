@@ -54,7 +54,6 @@ body {
     padding: 2rem;
 }
 
-/* Header */
 .main-header {
     text-align: center;
     margin-bottom: 3rem;
@@ -397,3 +396,4 @@ body {
 .status-miss {
     background: rgba(229, 9, 20, 0.25);
 }
+
