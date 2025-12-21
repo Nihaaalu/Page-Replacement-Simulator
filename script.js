@@ -82,20 +82,7 @@ function runFIFO(pages, framesCount) {
     let hits = 0;
     let faults = 0;
 
-<<<<<<< HEAD
-    // We can use a simple array for frames. 
-    // In FIFO, we replace the element at the 'oldest' index or similar logic.
-    // A simple queue approach calls shift(). But standard replacement usually implies a circular or specific order.
-    // Let's use a "queue" logic: 
-    // - If miss and not full: push.
-    // - If miss and full: shift() then push().
-    // Wait, typical OS array-based FIFO: indices 0, 1, 2. Replace at index 0, then 1, then 2, then 0.
-    
-    // Better implementation for visualization:
-    // Maintain the frames array and a pointer `nextToReplace`.
-=======
-  \
->>>>>>> cb60bd4c4841d15407431319ef218da27fba5ab8
+
     
     let nextToReplace = 0;
 
@@ -320,5 +307,6 @@ function renderResults(referenceString, result) {
 }
 <<<<<<< HEAD
 =======
+
 
 >>>>>>> cb60bd4c4841d15407431319ef218da27fba5ab8
