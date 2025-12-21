@@ -82,6 +82,7 @@ function runFIFO(pages, framesCount) {
     let hits = 0;
     let faults = 0;
 
+<<<<<<< HEAD
     // We can use a simple array for frames. 
     // In FIFO, we replace the element at the 'oldest' index or similar logic.
     // A simple queue approach calls shift(). But standard replacement usually implies a circular or specific order.
@@ -92,6 +93,9 @@ function runFIFO(pages, framesCount) {
     
     // Better implementation for visualization:
     // Maintain the frames array and a pointer `nextToReplace`.
+=======
+  \
+>>>>>>> cb60bd4c4841d15407431319ef218da27fba5ab8
     
     let nextToReplace = 0;
 
@@ -314,3 +318,7 @@ function renderResults(referenceString, result) {
         visualizerContainer.appendChild(card);
     });
 }
+<<<<<<< HEAD
+=======
+
+>>>>>>> cb60bd4c4841d15407431319ef218da27fba5ab8
